@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bloque 1 · El proceso tecnológico</title><link rel="stylesheet" href="css/style.css"></head>
+<body><a class="salto" href="#contenido">Saltar al contenido</a>
+<div class="contenedor">
+<div class="tarjeta"><header class="cabecera">
+  <div class="centro">
+    <img class="foto" src="img/merche.png" alt="Merche Regalado">
+    <h1>Bloque 1 · El proceso tecnológico</h1>
+    <h2 class="nombre-merche">Merche Regalado</h2>
+    <div class="escudos"><img src="img/logo-centro.png" alt="Logotipo del IES Santa Eulalia"><img class="bandera" src="img/bandera-extremadura.png" alt="Bandera de Extremadura"></div>
+  </div>
+</header></div>
+<main id="contenido">
+<p class="migas"><a href="index.html">⬅ Todos los bloques</a></p>
+<nav class="pasos-bloque" aria-label="Pasos del bloque"><a href="#teoria">1 · Teoría</a><a href="#practica">2 · Práctica</a><a href="#fin">3 · Termina</a></nav>
+
+<section class="tarjeta" id="teoria">
+  <h2 class="seccion">📚 1 · Teoría</h2>
+  <p class="ayuda">Pulsa la imagen para verla en grande. En el móvil, pellizca para ampliar.</p>
+  <button class="infografia" data-zoom type="button"><img src="img/infografias/bloque1-metodo-proyectos.png" alt="Infografía «La Tecnología y el Método de Proyectos»: definición de tecnología, necesidades que cubre (alimentación, vestido, transporte, ocio, salud e higiene, comunicación, trabajo y refugio), las 3 acciones (pensar, hacer, comprobar) y las 7 fases del método."></button>
+  <button class="infografia" data-zoom type="button"><img src="img/infografias/bloque1-memoria-tecnica.png" alt="Infografía «La Memoria Técnica y el Trabajo en Grupo»: los 10 apartados de la memoria, qué debemos y no debemos hacer en grupo, reparto de tareas y estilo de trabajo."></button>
+</section>
+
+<section class="tarjeta" id="practica">
+  <h2 class="seccion">🎮 2 · Práctica</h2>
+  <p class="ayuda">Se corrige solo. Puedes repetir todas las veces que quieras.</p>
+  <iframe class="app-marco" src="apps/proceso-tecnologico/index.html" title="Actividades del bloque 1" loading="lazy"></iframe>
+</section>
+
+<section class="tarjeta" id="fin">
+  <label class="hecho-caja"><input type="checkbox" id="hecho" data-n="1"> He terminado este bloque</label>
+</section>
+</main>
+<footer>Ciencia · Educación · Divulgación</footer>
+</div>
+<dialog id="visor" aria-label="Infografía ampliada"><button class="btn secundario" data-cerrar type="button">✖ Cerrar</button><img alt=""></dialog>
+<script src="js/site.js"></script></body></html>
